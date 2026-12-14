@@ -10,9 +10,16 @@ So "publishing" = render the image, add the pin to `data/pins.json` with status 
 
 ## Daily job (Sun–Fri, 08:00 Israel)
 1. `git pull`. Read `data/pins.json` — never repeat a title, topic angle or recipe already there.
-2. Pick 2 new pins. Rotation over the week (80% value / 20% direct marketing):
-   quick easy recipes · Shabbat cakes · high-protein meals · snack ideas · Kalila-character humor · app feature demo · persistence / food-management tips.
-   Roughly 1 of every 5 pins is direct marketing (app demo + CTA). Check what categories ran recently and balance.
+2. Pick 2 new pins. GOAL (set by owner): reach women searching Pinterest for a calm, comfortable way to lose weight or to stop gaining weight, and get them to open the app.
+   Every pin answers one of these search intents, in natural Hebrew, and ties it back to Kalila:
+   - "לרדת במשקל בלי דיאטה" / "ירידה במשקל בקצב רגוע" / "איך לרדת במשקל בלי לסבול"
+   - "לא לעלות במשקל בשבת / בחגים / בשמחות / באירועים"
+   - "ארוחות משביעות וקלות" / "ארוחת ערב קלה" / "ארוחה עשירה בחלבון" / "נשנוש במקום שוקולד"
+   - "עוגה לשבת קלה" / "מתכון קל ומהיר"
+   - "התמדה" / "חזרתי לאכול, מה עכשיו" / "אכלתי יותר מדי, מה עושים" (Kalila's no-guilt answer: נהנים, רושמים, ממשיכים)
+   - Kalila-character humor about everyday eating moments (one cookie, Shabbat table, kids' leftovers)
+   Mix: ~60% useful content with a soft CTA line on the image ("עוקבים בקלילה"), ~40% direct app value (how it works: photo/voice/typing, calories + protein, no guilt, personal guidance). Every description ends with a soft invitation to try Kalila.
+   Never promise results or numbers ("תרדי X ק"ג"), never shame. Calm, warm, funny, realistic. Check recent categories in pins.json and rotate.
 3. Light keyword research: one WebSearch for what Hebrew/Israeli audiences search (e.g. "מתכון קל ומהיר", "עוגה לשבת פרווה", "ארוחת ערב עשירה בחלבון"). Use natural Hebrew search phrases in title + description.
 4. Write `pins/src/<id>.html` (next 3-digit id) using `assets/style.css` classes and the existing pins as models. Then `python3 tools/render.py <id> <id>` (needs `pip install playwright --break-system-packages && python3 -m playwright install chromium` if missing).
 5. Visual QA: Read the PNG. Check: 1000×1500, Hebrew RTL correct, nothing overlapping or cut off, text readable on a phone, brand colors, footer "קלילה" + myklila.com. Fix and re-render until clean.
@@ -30,3 +37,6 @@ So "publishing" = render the image, add the pin to `data/pins.json` with status 
 
 ## Weekly report (Sunday)
 Read Pinterest Analytics (last 7 days) in the owner's Chrome: impressions, saves, outbound clicks, top pins. Signups are not directly measurable unless the app reports utm_source=pinterest. Send her a short Hebrew report + 2–3 recommendations, and adjust the category mix in this file's rotation if data clearly shows a winner.
+
+## Videos
+Finished Kalila videos live in `videos/` (vNNN.mp4 + vNNN.jpg thumbnail) and go to Pinterest by CSV upload in the owner's browser (Settings → Bulk create Pins), board "קלילה - אוכל קליל וטיפים", link `https://myklila.com/?utm_source=pinterest&utm_medium=video&utm_campaign=pins&utm_content=vNNN`. RSS can't carry video. Uploaded so far: v001 (עוגייה אחת), v002 (מצלמים, אומרים, כותבים).
