@@ -17,7 +17,7 @@ So "publishing" = render the image, add the pin to `data/pins.json` with status 
 4. Write `pins/src/<id>.html` (next 3-digit id) using `assets/style.css` classes and the existing pins as models. Then `python3 tools/render.py <id> <id>` (needs `pip install playwright --break-system-packages && python3 -m playwright install chromium` if missing).
 5. Visual QA: Read the PNG. Check: 1000×1500, Hebrew RTL correct, nothing overlapping or cut off, text readable on a phone, brand colors, footer "קלילה" + myklila.com. Fix and re-render until clean.
 6. Append to `data/pins.json`: id, date, category, title (≤100 chars), description (≤500 chars, natural, ends with a soft call to action), keywords, link = `https://myklila.com/?utm_source=pinterest&utm_medium=organic&utm_campaign=pins&utm_content=<id>`, status `published`.
-7. `python3 tools/build_feed.py`, commit ("pins <id>, <id>"), `git -c push.negotiate=true push`.
+7. `python3 tools/build_feed.py` (also writes go/<id>.html redirect pages — Pinterest requires feed links on the claimed domain 3205001-arch.github.io; they forward to the UTM link), commit ("pins <id>, <id>"), `git -c push.negotiate=true push`.
 8. If the Google Sheets connector is available, append both rows to the sheet "KLILA Pinterest Manager - מאגר פינים" (id 1qRHd1VPMFvrnn6NA9L2hfiQQPUzlo8lGpW8rQGM0QdM). If not, skip silently.
 
 ## Brand rules (must follow)
