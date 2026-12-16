@@ -40,3 +40,6 @@ Read Pinterest Analytics (last 7 days) in the owner's Chrome: impressions, saves
 
 ## Videos
 Finished Kalila videos live in `videos/` (vNNN.mp4 + vNNN.jpg thumbnail) and go to Pinterest by CSV upload in the owner's browser (Settings → Bulk create Pins), board "קלילה - אוכל קליל וטיפים", link `https://myklila.com/?utm_source=pinterest&utm_medium=video&utm_campaign=pins&utm_content=vNNN`. RSS can't carry video. Uploaded so far: v001 (עוגייה אחת), v002 (מצלמים, אומרים, כותבים).
+
+## Free calculator
+`calc/index.html` is a public daily-calorie calculator for women (https://3205001-arch.github.io/klila-pins/calc/), built at the owner's request. Pin 008 links to it. It keeps safety limits (18+, not pregnancy/nursing, no reduction target for low weight or below 1,500); do not remove them.

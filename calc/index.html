@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>כמה קלוריות את צריכה ביום? מחשבון חינמי לנשים | קלילה</title>
+<meta name="description" content="מחשבון קלוריות יומי לנשים, בחינם ובלי הרשמה. גיל, גובה, משקל ותנועה, ומקבלות הערכה רגועה לשמירה על המשקל או לירידה בקצב נעים.">
+<link rel="canonical" href="https://3205001-arch.github.io/klila-pins/calc/">
+<meta property="og:title" content="כמה קלוריות את צריכה ביום?">
+<meta property="og:description" content="מחשבון חינמי לנשים, בלי הרשמה. מבית קלילה.">
+<meta property="og:image" content="https://3205001-arch.github.io/klila-pins/pins/008.png">
+<meta property="og:url" content="https://3205001-arch.github.io/klila-pins/calc/">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+body{background:var(--c);color:var(--gd);font-size:18px;line-height:1.5}
+main{max-width:520px;margin:0 auto;padding:28px 20px 48px}
+.top{display:flex;align-items:flex-end;gap:12px}
+.top img{height:210px;flex:none;margin-bottom:-6px}
+.logo{font-size:30px;line-height:1;text-decoration:none;display:inline-block;margin-bottom:18px}
+h1{font-size:40px;line-height:1.08;margin:0;letter-spacing:-.5px}
+.lead{margin:12px 0 20px}
+form{background:#fff;border-radius:22px;padding:22px 20px;border:2px solid #e9e1d3;position:relative}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+label{font-weight:700;display:block}
+input[type=number]{width:100%;font:700 24px R,sans-serif;color:inherit;padding:10px;margin-top:6px;border:2px solid #cfc6b6;border-radius:12px;background:var(--c);text-align:center}
+small{font-weight:400;font-size:15px}
+fieldset{border:0;padding:0;margin:20px 0 0;min-width:0}legend{font-weight:700;margin-bottom:8px;padding:0}
+.o{display:flex;gap:12px;align-items:center;font-weight:400;padding:11px 14px;border:2px solid #e9e1d3;border-radius:12px;margin-bottom:8px;cursor:pointer}
+.o:has(input:checked){border-color:var(--g);background:#eef3ef;font-weight:700}
+.o input,.preg input{accent-color:var(--g);width:20px;height:20px;flex:none}
+.preg{display:flex;gap:12px;align-items:center;font-weight:400;margin-top:16px;cursor:pointer}
+button,.go{display:block;width:100%;font:800 22px R,sans-serif;border:0;border-radius:14px;padding:16px;margin-top:20px;background:#50705a;color:#fff;cursor:pointer;text-align:center;text-decoration:none}
+:focus-visible{outline:3px solid var(--p);outline-offset:2px}
+#err{color:#a63a34;font-weight:700;margin-top:12px}
+#res{margin-top:22px;background:var(--pl);border-radius:22px;padding:24px 20px;scroll-margin-top:12px}
+#res h2{font-size:26px;line-height:1.2}
+.n{font-weight:800;font-size:46px;line-height:1.1;margin-top:4px}
+.b{border-top:2px solid #eec4be;margin-top:18px;padding-top:16px}
+.info{margin-top:34px}.info h2{font-size:24px;margin:22px 0 6px}
+.note{font-size:15px;margin-top:26px;border-top:2px solid #e9e1d3;padding-top:16px}
+@media(max-width:380px){h1{font-size:34px}.top img{height:170px}}
+</style></head><body><main>
+<a class="logo" href="https://myklila.com/?utm_source=calculator&amp;utm_medium=organic&amp;utm_campaign=calc" data-app>קלי<span>לה</span></a>
+<div class="top"><div><h1>כמה קלוריות את צריכה ביום?</h1><p class="lead">ארבע שאלות קצרות. בלי הרשמה, ובלי להרצות לך.</p></div><img src="../assets/klila/ok-wink.png" alt="קלילה קורצת"></div>
+<form id="f" novalidate>
+ <div class="row">
+  <label>גיל<input id="a" type="number" inputmode="numeric"></label>
+  <label>גובה <small>בס"מ</small><input id="h" type="number" inputmode="numeric"></label>
+  <label>משקל <small>בק"ג</small><input id="w" type="number" inputmode="decimal" step="0.1"></label>
+ </div>
+ <fieldset><legend>כמה את זזה ביום רגיל?</legend>
+  <label class="o"><input type="radio" name="m" value="1.2" checked>בעיקר יושבת</label>
+  <label class="o"><input type="radio" name="m" value="1.375">קצת הליכה וסידורים</label>
+  <label class="o"><input type="radio" name="m" value="1.55">פעילות כמה פעמים בשבוע</label>
+  <label class="o"><input type="radio" name="m" value="1.725">פעילות כמעט כל יום</label>
+ </fieldset>
+ <label class="preg"><input type="checkbox" id="p">אני בהיריון או מניקה</label>
+ <button>לחשב לי</button>
+ <p id="err" role="alert" hidden></p>
+</form>
+<section id="res" aria-live="polite" hidden></section>
+<section class="info">
+ <h2>איך זה מחושב?</h2><p>לפי נוסחת מיפלין־סן ז'אור לנשים, שמעריכה כמה הגוף צורך במנוחה, כפול רמת התנועה שלך. זו הערכה, לא מדידה, ולכן מוצג טווח.</p>
+ <h2>ומה עושים עם המספר?</h2><p>נהנים, רושמים וממשיכים. באפליקציית קלילה רושמים ארוחה בצילום, בהקלטה או בכתיבה, ורואים קלוריות וחלבון לאורך היום.</p>
+</section>
+<p class="note">המחשבון מיועד לנשים בריאות מגיל 18, ונותן מידע כללי שאינו ייעוץ רפואי. אם יש לך מחלה, טיפול תרופתי או קושי סביב אוכל, עדיף להתייעץ עם רופאה או דיאטנית. הנתונים שהקלדת מחושבים בטלפון שלך ולא נשלחים אלינו.</p>
+</main><script>
+(function(){
+var q=new URLSearchParams(location.search),s=q.get('utm_source');
+var url='https://myklila.com/?utm_source='+(/^[a-z]{2,20}$/.test(s||'')?s:'calculator')+'&utm_medium=organic&utm_campaign=calc&utm_content=calculator';
+document.querySelector('[data-app]').href=url;
+var $=function(i){return document.getElementById(i)},r=$('res'),e=$('err');
+function rng(x){x=Math.round(x/50)*50;return '<bdi dir="ltr">'+(x-50).toLocaleString('en')+'–'+(x+50).toLocaleString('en')+'</bdi>'}
+var cta='<a class="go" href="'+url+'">לנסות את קלילה</a>';
+function show(h){r.innerHTML=h;r.hidden=false;r.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+$('f').addEventListener('submit',function(ev){ev.preventDefault();e.hidden=true;r.hidden=true;
+ var a=+$('a').value,h=+$('h').value,w=+$('w').value,m=+document.querySelector('[name=m]:checked').value;
+ function bad(t){e.textContent=t;e.hidden=false}
+ if(!a||!h||!w)return bad('חסר פרט אחד. צריך גיל, גובה ומשקל.');
+ if(a<18)return show('<h2>המחשבון מתאים מגיל 18</h2><p>בגיל שלך הגוף עוד גדל, והמספרים כאן לא מתאימים. אם יש שאלה על אוכל, כדאי לדבר עם הורה או עם רופאה.</p>');
+ if(a>90)return bad('המחשבון מתאים עד גיל 90.');
+ if(h<130||h>210)return bad('הגובה צריך להיות בס"מ, למשל 163.');
+ if(w<30||w>250)return bad('המשקל צריך להיות בק"ג, בין 30 ל־250.');
+ if($('p').checked)return show('<h2>קודם כול, בשעה טובה</h2><p>בהיריון ובהנקה הגוף צריך יותר, וכמה בדיוק זה אישי. את המספר הזה כדאי לקבל מרופאה, מאחות או מדיאטנית.</p>');
+ var bmi=w/Math.pow(h/100,2);
+ if(bmi<18.5)return show('<h2>כאן עדיף ייעוץ אישי</h2><p>לפי הגובה והמשקל שהזנת, מחשבון כללי לא מתאים. כדאי לדבר עם רופאה או דיאטנית.</p>');
+ var k=(10*w+6.25*h-5*a-161)*m,low=k-300;
+ var o='<h2>כדי לשמור על המשקל</h2><p class="n">'+rng(k)+'</p><p>קלוריות ביום, בערך</p>';
+ if(bmi>=22&&low>=1500)o+='<div class="b"><h2>כדי לרדת בקצב רגוע</h2><p class="n">'+rng(low)+'</p><p>קלוריות ביום, בערך. הפחתה קטנה, שמשאירה מקום גם לעוגה בשבת.</p></div>';
+ else if(bmi>=22)o+='<div class="b"><p><b>רוצה לרדת?</b> במקרה שלך לא כדאי להפחית לבד. דיאטנית תתאים לך תוכנית אישית.</p></div>';
+ show(o+cta)});
+})();
+</script></body></html>
